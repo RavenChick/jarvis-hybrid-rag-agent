@@ -1,0 +1,14 @@
+rest_command:
+  jarvis_pc_command:
+    url: "http://192.168.1.101:8765/api/command"
+    method: POST
+    timeout: 25
+    headers:
+      Authorization: !secret jarvis_bridge_token
+      Content-Type: "application/json"
+    payload: >
+      {"text": "{{ command }}", "speak": {{ speak | default(false) | tojson }}}
+
+stt:
+  - platform: groq_stt
+    api_key: !secret groq_api_key

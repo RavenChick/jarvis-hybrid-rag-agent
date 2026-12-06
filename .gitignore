@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.log
+.env
+providers.json
+commands.yaml
+tts_config.json
+cache/
+tts_cache/
+vosk-model*/
+voice_pack/
+.venv/
+venv/

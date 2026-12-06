@@ -1,0 +1,11 @@
+ha_url: "http://192.168.1.100:8123"
+ha_token: "YOUR_HA_LONG_LIVED_TOKEN"
+bridge_port: 8765
+bridge_token: "CHANGE_ME_BRIDGE_TOKEN"
+
+commands:
+  desk_lamp_on:
+    phrases: ["включи настольную лампу", "включи свет на столе"]
+    service: "light/turn_on"
+    entity_id: "light.desk_lamp"
+    reply: "Настольная лампа включена."

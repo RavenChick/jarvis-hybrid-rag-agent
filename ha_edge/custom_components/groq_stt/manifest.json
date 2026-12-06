@@ -1,0 +1,9 @@
+{
+  "domain": "groq_stt",
+  "name": "Groq Whisper STT",
+  "version": "1.0.0",
+  "documentation": "https://console.groq.com/docs/speech-to-text",
+  "requirements": [],
+  "codeowners": [],
+  "iot_class": "cloud_polling"
+}
